@@ -1,0 +1,11 @@
+name: TechSource Source Finder
+machine_name: techsource-source-finder
+type: pdb
+description: 'Search student technology resources and step-by-step guides.'
+category: TechSource
+core_version_requirement: ^11.2 || ^12
+presentation: react
+add_js:
+  footer:
+    source-finder.js: {}
+    source-finder-block.js: {}
