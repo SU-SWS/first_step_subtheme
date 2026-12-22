@@ -14,6 +14,7 @@
         return;
       }
       this.setAttribute('data-track', 'off');
+      this.setAttribute('data-theme', 'light');
       window.SourceFinder.mount(this);
     }
   }
